@@ -1,3 +1,9 @@
 /node_modules
 .idea/workspace.xml
 /backend/public/images
+.env
+.env.*
+!.env.example
+.idea/
+*.iml
+.DS_Store
